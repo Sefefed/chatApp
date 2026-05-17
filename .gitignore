@@ -1,3 +1,53 @@
+# Ignore build artifacts
+/build/
+/*/build/
+/.gradle/
+out/
+target/
+
+# IDE and OS files
+/.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Logs and runtime files
+/logs/
+*.log
+*.pid
+*.pid.*
+client_run_debug.log
+
+# Sensitive files and secrets
+.env
+.env.*
+credentials.json
+secrets.json
+FIXES_APPLIED.md
+
+# Keys, certificates, keystores
+*.pem
+*.key
+*.p12
+*.jks
+*.crt
+*.csr
+*.keystore
+
+# Database files
+*.db
+*.sqlite
+database/*.db
+
+# Java/gradle specific
+*.class
+*.jar
+bin/
+
+# Misc
+.cache/
+.classpath
+.project
 # Build outputs
 out/
 
