@@ -1,0 +1,331 @@
+/* New clean, modern login styles */
+
+/* Layout */
+BorderPane {
+    -fx-background-color: linear-gradient(to bottom right, #0f1724 0%, #0b1221 100%);
+}
+
+.left-panel {
+    -fx-pref-width: 460px;
+    -fx-alignment: center;
+    -fx-background-color: linear-gradient(135deg, rgba(76,29,149,0.55), rgba(17,24,39,0.2));
+}
+
+/* Animated Header */
+.login-header {
+    -fx-background-color: linear-gradient(135deg, rgba(108, 60, 245, 0.2), rgba(138, 43, 226, 0.1));
+    -fx-background-radius: 0 0 30 30;
+    -fx-effect: dropshadow(gaussian, rgba(108, 60, 245, 0.3), 20, 0, 0, 5);
+}
+
+.brand-title {
+    -fx-font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+    -fx-font-size: 44px;
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+}
+
+.brand-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(255,255,255,0.8);
+}
+
+/* Large icon for banner */
+.login-card {
+    -fx-background-color: rgba(255,255,255,0.04);
+    -fx-background-radius: 12px;
+    -fx-padding: 28 28 24 28;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 20, 0.2, 0, 4);
+}
+
+.card-title {
+    -fx-font-size: 22px;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+}
+
+.card-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(255,255,255,0.7);
+}
+
+/* Form fields */
+.form .field-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: rgba(255,255,255,0.8);
+}
+
+.form TextField, .form PasswordField {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255,255,255,0.45);
+    -fx-background-radius: 8px;
+    -fx-padding: 10 12 10 12;
+    -fx-border-color: transparent;
+}
+
+.form TextField:focused, .form PasswordField:focused {
+    -fx-border-color: rgba(99,102,241,0.9);
+    -fx-border-width: 1.5px;
+}
+
+/* Buttons */
+.primary-btn {
+    -fx-background-color: linear-gradient(90deg,#7c3aed,#5b21b6);
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-background-radius: 8px;
+    -fx-padding: 10 18 10 18;
+}
+
+.ghost-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(255,255,255,0.12);
+    -fx-text-fill: rgba(255,255,255,0.9);
+    -fx-background-radius: 8px;
+}
+
+/* Server Config Card */
+/* Status */
+.status {
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(255,255,255,0.9);
+    -fx-min-height: 20px;
+}
+
+.status.error {
+    -fx-text-fill: #ff6b6b;
+}
+
+.status.success {
+    -fx-text-fill: #4ade80;
+}
+
+/* Responsive tweaks */
+@media screen and (max-width: 900px) {
+    .left-panel { -fx-pref-width: 0px; }
+}
+
+.field-label-modern {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 11px;
+    -fx-text-fill: #a0aec0;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+}
+
+.modern-field, .modern-field-small {
+    -fx-background-color: rgba(20, 20, 45, 0.8);
+    -fx-text-fill: #e2e8f0;
+    -fx-prompt-text-fill: #718096;
+    -fx-background-radius: 25;
+    -fx-border-color: rgba(108, 60, 245, 0.5);
+    -fx-border-radius: 25;
+    -fx-padding: 8 15;
+    -fx-font-size: 13px;
+}
+
+.modern-field:focused, .modern-field-small:focused {
+    -fx-border-color: #6c3cf5;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(108, 60, 245, 0.6), 10, 0, 0, 0);
+}
+
+.modern-field-small {
+    -fx-pref-width: 80px;
+}
+
+/* Premium Tab Pane */
+.premium-tabs {
+    -fx-background-color: transparent;
+    -fx-tab-min-height: 48px;
+    -fx-tab-max-height: 48px;
+}
+
+.premium-tabs .tab-header-area {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 10 0;
+}
+
+.premium-tabs .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.premium-tabs .tab {
+    -fx-background-color: rgba(30, 30, 60, 0.5);
+    -fx-background-radius: 25 25 0 0;
+    -fx-padding: 10 30;
+    -fx-cursor: hand;
+}
+
+.premium-tabs .tab:selected {
+    -fx-background-color: linear-gradient(135deg, rgba(108, 60, 245, 0.9), rgba(138, 43, 226, 0.9));
+    -fx-effect: dropshadow(gaussian, rgba(108, 60, 245, 0.5), 10, 0, 0, 0);
+}
+
+.premium-tabs .tab .tab-label {
+    -fx-text-fill: #a0aec0;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.premium-tabs .tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+
+/* Authentication Forms */
+.auth-form {
+    -fx-background-color: rgba(20, 20, 40, 0.4);
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 10);
+}
+
+.input-group {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+.input-label {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 10px;
+    -fx-text-fill: #a0aec0;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1.5px;
+}
+
+.neo-field {
+    -fx-background-color: rgba(10, 10, 20, 0.8);
+    -fx-text-fill: #e2e8f0;
+    -fx-prompt-text-fill: #718096;
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(108, 60, 245, 0.3);
+    -fx-border-radius: 12;
+    -fx-padding: 12 15;
+    -fx-font-size: 14px;
+    -fx-transition: all 0.3s ease;
+}
+
+.neo-field:focused {
+    -fx-border-color: #6c3cf5;
+    -fx-border-width: 2px;
+    -fx-background-color: rgba(15, 15, 30, 0.9);
+    -fx-effect: dropshadow(gaussian, rgba(108, 60, 245, 0.4), 8, 0, 0, 0);
+}
+
+.input-glow {
+    -fx-pref-height: 2px;
+    -fx-background-color: linear-gradient(90deg, transparent, #6c3cf5, #8a2be2, transparent);
+    -fx-opacity: 0;
+    -fx-transition: opacity 0.3s ease;
+}
+
+.neo-field:focused ~ .input-glow {
+    -fx-opacity: 1;
+}
+
+/* Premium Buttons */
+.premium-button {
+    -fx-background-color: linear-gradient(135deg, #6c3cf5, #8a2be2);
+    -fx-text-fill: white;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 25;
+    -fx-background-radius: 30;
+    -fx-cursor: hand;
+    -fx-border: none;
+    -fx-transition: all 0.3s ease;
+}
+
+.premium-button:hover {
+    -fx-background-color: linear-gradient(135deg, #7b4cf5, #9a3be2);
+    -fx-effect: dropshadow(gaussian, rgba(108, 60, 245, 0.8), 15, 0, 0, 5);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.premium-button:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.premium-button-secondary {
+    -fx-background-color: linear-gradient(135deg, #2c3e50, #3498db);
+}
+
+.premium-button-secondary:hover {
+    -fx-background-color: linear-gradient(135deg, #34495e, #3ba0e0);
+}
+
+/* Status Labels */
+.status-label {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 12px;
+    -fx-padding: 5 10;
+    -fx-background-radius: 15;
+}
+
+.status-label.success {
+    -fx-text-fill: #48bb78;
+    -fx-background-color: rgba(72, 187, 120, 0.1);
+}
+
+.status-label.error {
+    -fx-text-fill: #fc8181;
+    -fx-background-color: rgba(252, 129, 129, 0.1);
+}
+
+/* Premium Footer */
+.premium-footer {
+    -fx-background-color: rgba(0, 0, 0, 0.3);
+    -fx-background-radius: 30 30 0 0;
+}
+
+.footer-divider {
+    -fx-pref-width: 30px;
+    -fx-pref-height: 1px;
+    -fx-background-color: linear-gradient(90deg, transparent, #6c3cf5, transparent);
+}
+
+.footer-label {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 10px;
+    -fx-text-fill: #718096;
+}
+
+.footer-separator {
+    -fx-font-size: 8px;
+    -fx-text-fill: #6c3cf5;
+}
+
+/* Scrollbar Styling */
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #6c3cf5;
+    -fx-background-radius: 10;
+}
+
+/* Smooth Transitions */
+.root-pane, .neo-field, .premium-button, .tab {
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover effects for tabs */
+.premium-tabs .tab:hover {
+    -fx-background-color: rgba(108, 60, 245, 0.3);
+    -fx-scale-y: 1.05;
+}
+
+/* Loading animation (optional) */
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+.premium-button:disabled {
+    -fx-opacity: 0.6;
+    -fx-cursor: wait;
+}

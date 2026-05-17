@@ -1,0 +1,344 @@
+[1/4] Checking dependencies...
+[2/4] Compiling sources (skips if existing compiled classes found)...
+src\main\java\com\nexuschat\client\ClientApp.java:10: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\client\ClientApp.java:11: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\client\ClientApp.java:21: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ClientApp.class);
+                         ^
+  symbol:   class Logger
+  location: class ClientApp
+src\main\java\com\nexuschat\client\controllers\DashboardController.java:22: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\client\controllers\DashboardController.java:23: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\client\controllers\DashboardController.java:35: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(DashboardController.class);
+                         ^
+  symbol:   class Logger
+  location: class DashboardController
+src\main\java\com\nexuschat\client\controllers\LoginController.java:20: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\client\controllers\LoginController.java:21: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\client\controllers\LoginController.java:31: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(LoginController.class);
+                         ^
+  symbol:   class Logger
+  location: class LoginController
+src\main\java\com\nexuschat\client\NetworkClient.java:9: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\client\NetworkClient.java:10: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\client\NetworkClient.java:33: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(NetworkClient.class);
+                         ^
+  symbol:   class Logger
+  location: class NetworkClient
+src\main\java\com\nexuschat\client\services\PacketDispatcher.java:5: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\client\services\PacketDispatcher.java:6: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\client\services\PacketDispatcher.java:24: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(PacketDispatcher.class);
+                         ^
+  symbol:   class Logger
+  location: class PacketDispatcher
+src\main\java\com\nexuschat\server\AuthManager.java:6: error: package org.mindrot.jbcrypt does not exist
+import org.mindrot.jbcrypt.BCrypt;
+                          ^
+src\main\java\com\nexuschat\server\AuthManager.java:7: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\AuthManager.java:8: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\AuthManager.java:23: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(AuthManager.class);
+                         ^
+  symbol:   class Logger
+  location: class AuthManager
+src\main\java\com\nexuschat\server\database\UserRepository.java:4: error: package org.mindrot.jbcrypt does not exist
+import org.mindrot.jbcrypt.BCrypt;
+                          ^
+src\main\java\com\nexuschat\server\database\UserRepository.java:5: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\database\UserRepository.java:6: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\database\UserRepository.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(UserRepository.class);
+                         ^
+  symbol:   class Logger
+  location: class UserRepository
+src\main\java\com\nexuschat\server\database\DatabaseManager.java:3: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\database\DatabaseManager.java:4: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\database\DatabaseManager.java:25: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(DatabaseManager.class);
+                         ^
+  symbol:   class Logger
+  location: class DatabaseManager
+src\main\java\com\nexuschat\server\ClientHandler.java:7: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\ClientHandler.java:8: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\ClientHandler.java:21: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ClientHandler.class);
+                         ^
+  symbol:   class Logger
+  location: class ClientHandler
+src\main\java\com\nexuschat\server\ClientRegistry.java:3: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\ClientRegistry.java:4: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\RoomService.java:10: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\RoomService.java:11: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\MessageRouter.java:7: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\MessageRouter.java:8: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\MessageRouter.java:22: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(MessageRouter.class);
+                         ^
+  symbol:   class Logger
+  location: class MessageRouter
+src\main\java\com\nexuschat\server\database\MessageRepository.java:4: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\database\MessageRepository.java:5: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\database\MessageRepository.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(MessageRepository.class);
+                         ^
+  symbol:   class Logger
+  location: class MessageRepository
+src\main\java\com\nexuschat\server\RoomService.java:25: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(RoomService.class);
+                         ^
+  symbol:   class Logger
+  location: class RoomService
+src\main\java\com\nexuschat\server\database\RoomRepository.java:3: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\database\RoomRepository.java:4: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\database\RoomRepository.java:15: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(RoomRepository.class);
+                         ^
+  symbol:   class Logger
+  location: class RoomRepository
+src\main\java\com\nexuschat\server\ClientRegistry.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ClientRegistry.class);
+                         ^
+  symbol:   class Logger
+  location: class ClientRegistry
+src\main\java\com\nexuschat\server\database\SchemaInitializer.java:3: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\database\SchemaInitializer.java:4: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\database\SchemaInitializer.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(SchemaInitializer.class);
+                         ^
+  symbol:   class Logger
+  location: class SchemaInitializer
+src\main\java\com\nexuschat\server\HeartbeatService.java:6: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\HeartbeatService.java:7: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\HeartbeatService.java:19: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(HeartbeatService.class);
+                         ^
+  symbol:   class Logger
+  location: class HeartbeatService
+src\main\java\com\nexuschat\server\ServerApp.java:5: error: package org.slf4j does not exist
+import org.slf4j.Logger;
+                ^
+src\main\java\com\nexuschat\server\ServerApp.java:6: error: package org.slf4j does not exist
+import org.slf4j.LoggerFactory;
+                ^
+src\main\java\com\nexuschat\server\ServerApp.java:22: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ServerApp.class);
+                         ^
+  symbol:   class Logger
+  location: class ServerApp
+src\main\java\com\nexuschat\shared\protocols\PacketSerializer.java:15: error: cannot find symbol
+    private static final Gson GSON = new GsonBuilder()
+                         ^
+  symbol:   class Gson
+  location: class PacketSerializer
+src\main\java\com\nexuschat\shared\protocols\PacketSerializer.java:3: error: package com.google.gson does not exist
+import com.google.gson.*;
+^
+src\main\java\com\nexuschat\client\ClientApp.java:21: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ClientApp.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class ClientApp
+src\main\java\com\nexuschat\client\controllers\DashboardController.java:35: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(DashboardController.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class DashboardController
+src\main\java\com\nexuschat\client\controllers\LoginController.java:31: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(LoginController.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class LoginController
+src\main\java\com\nexuschat\client\NetworkClient.java:33: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(NetworkClient.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class NetworkClient
+src\main\java\com\nexuschat\client\services\PacketDispatcher.java:24: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(PacketDispatcher.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class PacketDispatcher
+src\main\java\com\nexuschat\server\AuthManager.java:23: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(AuthManager.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class AuthManager
+src\main\java\com\nexuschat\server\AuthManager.java:64: error: cannot find symbol
+            memUsers.put(username, BCrypt.hashpw(plainPassword, BCrypt.gensalt(12)));
+                                   ^
+  symbol:   variable BCrypt
+  location: class AuthManager
+src\main\java\com\nexuschat\server\AuthManager.java:64: error: cannot find symbol
+            memUsers.put(username, BCrypt.hashpw(plainPassword, BCrypt.gensalt(12)));
+                                                                ^
+  symbol:   variable BCrypt
+  location: class AuthManager
+src\main\java\com\nexuschat\server\AuthManager.java:80: error: cannot find symbol
+            valid = BCrypt.checkpw(plainPassword, user.get().passwordHash());
+                    ^
+  symbol:   variable BCrypt
+  location: class AuthManager
+src\main\java\com\nexuschat\server\AuthManager.java:85: error: cannot find symbol
+            valid = BCrypt.checkpw(plainPassword, hash);
+                    ^
+  symbol:   variable BCrypt
+  location: class AuthManager
+src\main\java\com\nexuschat\server\database\UserRepository.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(UserRepository.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class UserRepository
+src\main\java\com\nexuschat\server\database\UserRepository.java:29: error: cannot find symbol
+            ps.setString(2, BCrypt.hashpw(plainPassword, BCrypt.gensalt(12)));
+                            ^
+  symbol:   variable BCrypt
+  location: class UserRepository
+src\main\java\com\nexuschat\server\database\UserRepository.java:29: error: cannot find symbol
+            ps.setString(2, BCrypt.hashpw(plainPassword, BCrypt.gensalt(12)));
+                                                         ^
+  symbol:   variable BCrypt
+  location: class UserRepository
+src\main\java\com\nexuschat\server\database\UserRepository.java:74: error: cannot find symbol
+            ps.setString(1, BCrypt.hashpw(newPlainPassword, BCrypt.gensalt(12)));
+                            ^
+  symbol:   variable BCrypt
+  location: class UserRepository
+src\main\java\com\nexuschat\server\database\UserRepository.java:74: error: cannot find symbol
+            ps.setString(1, BCrypt.hashpw(newPlainPassword, BCrypt.gensalt(12)));
+                                                            ^
+  symbol:   variable BCrypt
+  location: class UserRepository
+src\main\java\com\nexuschat\server\database\DatabaseManager.java:25: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(DatabaseManager.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class DatabaseManager
+src\main\java\com\nexuschat\server\ClientHandler.java:21: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ClientHandler.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class ClientHandler
+src\main\java\com\nexuschat\server\ClientRegistry.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ClientRegistry.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class ClientRegistry
+src\main\java\com\nexuschat\server\RoomService.java:25: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(RoomService.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class RoomService
+src\main\java\com\nexuschat\server\MessageRouter.java:22: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(MessageRouter.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class MessageRouter
+src\main\java\com\nexuschat\server\database\MessageRepository.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(MessageRepository.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class MessageRepository
+src\main\java\com\nexuschat\server\database\RoomRepository.java:15: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(RoomRepository.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class RoomRepository
+src\main\java\com\nexuschat\server\database\SchemaInitializer.java:16: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(SchemaInitializer.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class SchemaInitializer
+src\main\java\com\nexuschat\server\HeartbeatService.java:19: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(HeartbeatService.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class HeartbeatService
+src\main\java\com\nexuschat\server\ServerApp.java:22: error: cannot find symbol
+    private static final Logger LOG = LoggerFactory.getLogger(ServerApp.class);
+                                      ^
+  symbol:   variable LoggerFactory
+  location: class ServerApp
+src\main\java\com\nexuschat\shared\protocols\PacketSerializer.java:15: error: cannot find symbol
+    private static final Gson GSON = new GsonBuilder()
+                                         ^
+  symbol:   class GsonBuilder
+  location: class PacketSerializer
+src\main\java\com\nexuschat\shared\protocols\PacketSerializer.java:31: error: cannot find symbol
+        JsonObject obj = JsonParser.parseString(json).getAsJsonObject();
+        ^
+  symbol:   class JsonObject
+  location: class PacketSerializer
+src\main\java\com\nexuschat\shared\protocols\PacketSerializer.java:31: error: cannot find symbol
+        JsonObject obj = JsonParser.parseString(json).getAsJsonObject();
+                         ^
+  symbol:   variable JsonParser
+  location: class PacketSerializer
+83 errors

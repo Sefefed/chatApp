@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.nexuschat.client.controllers.LoginController"
+            fx:id="rootPane"
+            prefWidth="900" prefHeight="600"
+            stylesheets="@/styles/login-styles.css">
+
+    <!-- Animated background area (left) -->
+    <left>
+        <StackPane fx:id="leftPane" styleClass="left-panel">
+            <VBox alignment="CENTER" spacing="12">
+                <Label text="NexusChat" styleClass="brand-title" />
+                <Label text="Secure • Fast • Beautiful" styleClass="brand-subtitle" />
+            </VBox>
+        </StackPane>
+    </left>
+
+    <!-- Login card (right) -->
+    <right>
+        <StackPane BorderPane.alignment="CENTER_RIGHT">
+            <VBox alignment="CENTER" spacing="16" styleClass="login-card" prefWidth="420" prefHeight="460">
+            <VBox alignment="CENTER" spacing="6">
+                <Label text="Welcome back" styleClass="card-title" />
+                <Label text="Sign in to continue to NexusChat" styleClass="card-subtitle" />
+            </VBox>
+
+            <VBox spacing="10" alignment="CENTER_LEFT" styleClass="form">
+                <Label text="Username" styleClass="field-label" />
+                <TextField fx:id="loginUsername" promptText="username@example.com" />
+
+                <Label text="Password" styleClass="field-label" />
+                <PasswordField fx:id="loginPassword" promptText="Enter your password" />
+                <TextField fx:id="loginPasswordVisible" visible="false" managed="false" />
+
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <CheckBox fx:id="showPasswordCheck" text="Show password" />
+                    <CheckBox fx:id="rememberCheck" text="Remember me" />
+                </HBox>
+
+                <Label fx:id="loginStatus" text="" wrapText="true" styleClass="status" />
+
+                <Button fx:id="loginButton" text="Sign In" onAction="#handleLogin" styleClass="primary-btn" />
+
+                <HBox alignment="CENTER" spacing="8">
+                    <Label text="Don't have an account?" />
+                    <Hyperlink fx:id="createLink" text="Create one" onAction="#handleRegister" />
+                </HBox>
+            </VBox>
+
+            <Separator />
+
+            <HBox alignment="CENTER" spacing="12">
+                <Button fx:id="googleBtn" text="Sign in with Google" styleClass="ghost-btn" />
+                <Button fx:id="guestBtn" text="Continue as Guest" styleClass="ghost-btn" onAction="#handleGuest" />
+            </HBox>
+        </VBox>
+        </StackPane>
+    </right>
+
+</BorderPane>

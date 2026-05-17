@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.nexuschat.client.controllers.SettingsController"
+      styleClass="root-pane"
+      spacing="16"
+      prefWidth="500" prefHeight="400">
+
+    <padding><Insets top="24" right="32" bottom="24" left="32"/></padding>
+
+    <Label text="Settings" styleClass="app-title"/>
+
+    <!-- Profile section -->
+    <TitledPane text="Profile" collapsible="false" styleClass="settings-pane">
+        <VBox spacing="10">
+            <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label text="Username:" styleClass="field-label"/>
+                <Label fx:id="usernameLabel" styleClass="username-label"/>
+            </HBox>
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label text="Status:" styleClass="field-label"/>
+                <ComboBox fx:id="statusCombo" styleClass="combo-box"/>
+            </HBox>
+        </VBox>
+    </TitledPane>
+
+    <!-- Password section -->
+    <TitledPane text="Change Password" collapsible="false" styleClass="settings-pane">
+        <VBox spacing="10">
+            <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+            <PasswordField fx:id="currentPasswordField" promptText="Current password"
+                           styleClass="text-field"/>
+            <PasswordField fx:id="newPasswordField" promptText="New password"
+                           styleClass="text-field"/>
+            <PasswordField fx:id="confirmPasswordField" promptText="Confirm new password"
+                           styleClass="text-field"/>
+            <Button text="Update Password" onAction="#handleChangePassword"
+                    styleClass="primary-button"/>
+        </VBox>
+    </TitledPane>
+
+    <!-- Appearance -->
+    <TitledPane text="Appearance" collapsible="false" styleClass="settings-pane">
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+            <Label text="Theme:" styleClass="field-label"/>
+            <ToggleButton fx:id="darkModeToggle" text="Dark Mode"
+                          onAction="#handleThemeToggle" styleClass="toggle-button"/>
+        </HBox>
+    </TitledPane>
+
+    <Label fx:id="statusLabel" text="" styleClass="status-label"/>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <Button text="Close" onAction="#handleClose" styleClass="secondary-button"/>
+</VBox>

@@ -1,0 +1,73 @@
+[1/4] Checking dependencies...
+[2/4] Compiling sources (skips if existing compiled classes found)...
+[3/4] Copying resources...
+[4/4] Launching NexusChat client...
+18:01:41.038 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+18:02:21.077 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Connected to localhost:9090
+18:02:42.931 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+18:02:46.822 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+18:02:48.511 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+18:03:19.572 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Disconnected from server

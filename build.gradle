@@ -1,0 +1,63 @@
+plugins {
+    id 'application'
+}
+
+group = 'com.nexuschat'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JavaFX 21 (Windows). Change ':win' to ':mac' or ':linux' on other platforms.
+    implementation "org.openjfx:javafx-controls:21.0.4:win"
+    implementation "org.openjfx:javafx-fxml:21.0.4:win"
+    implementation "org.openjfx:javafx-base:21.0.4:win"
+    implementation "org.openjfx:javafx-graphics:21.0.4:win"
+
+    // JSON serialization
+    implementation 'com.google.code.gson:gson:2.11.0'
+
+    // MySQL JDBC driver (swap for sqlite-jdbc if using SQLite)
+    implementation 'mysql:mysql-connector-java:8.0.33'
+
+    // Password hashing (BCrypt)
+    implementation 'org.mindrot:jbcrypt:0.4'
+
+    // Logging
+    implementation 'org.slf4j:slf4j-api:2.0.13'
+    implementation 'ch.qos.logback:logback-classic:1.5.6'
+
+    // Annotations
+    compileOnly 'org.jetbrains:annotations:24.1.0'
+}
+
+// ── Client launcher ──────────────────────────────────────────────────────────
+application {
+    mainClass = 'com.nexuschat.client.ClientApp'  // run client with: ./gradlew run
+}
+
+// ── Server launcher (run with: ./gradlew runServer) ──────────────────────────
+tasks.register('runServer', JavaExec) {
+    group = 'application'
+    description = 'Start the NexusChat server'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.nexuschat.server.ServerApp'
+    jvmArgs += [
+        '--add-opens=javafx.graphics/com.sun.javafx.tk=ALL-UNNAMED',
+        '--add-opens=javafx.graphics/com.sun.javafx.application=ALL-UNNAMED'
+    ]
+}
+
+tasks.withType(JavaExec).configureEach {
+    jvmArgs += [
+        '--add-opens=javafx.graphics/com.sun.javafx.tk=ALL-UNNAMED',
+        '--add-opens=javafx.graphics/com.sun.javafx.application=ALL-UNNAMED'
+    ]
+}

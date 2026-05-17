@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.nexuschat.client.controllers.DashboardController"
+            styleClass="dashboard-root"
+            prefWidth="1300" prefHeight="820">
+
+    <!-- Top navigation bar -->
+    <top>
+        <HBox styleClass="top-nav" spacing="12" alignment="CENTER_LEFT">
+            <padding><Insets top="10" right="18" bottom="10" left="18"/></padding>
+            <Label text="NexusChat" styleClass="brand-label"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="currentRoomLabel" text="# general" styleClass="room-title"/>
+            <TextField fx:id="searchField" promptText="Search messages, users, channels..." styleClass="search-field" prefWidth="300"/>
+            <Button fx:id="settingsButton" text="⚙" styleClass="icon-button" onAction="#handleSettings"/>
+        </HBox>
+    </top>
+
+    <!-- Left: server & navigation -->
+    <left>
+        <VBox styleClass="left-pane" prefWidth="280">
+            <HBox styleClass="user-info-bar" alignment="CENTER_LEFT" spacing="12">
+                <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+                <Label text="●" style="-fx-font-size:14px; -fx-text-fill:#22c55e;"/>
+                <Label fx:id="usernameLabel" styleClass="username-label"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="newRoomButton" text="+" styleClass="icon-button" onAction="#handleNewRoom"/>
+            </HBox>
+
+            <Separator/>
+
+            <VBox styleClass="nav-sections" spacing="8" padding="8">
+                <Label text="Servers" styleClass="section-title"/>
+                <ListView fx:id="roomListView" styleClass="room-list" prefHeight="220"/>
+
+                <Label text="Direct Messages" styleClass="section-title"/>
+                <ListView fx:id="userListView" styleClass="user-list" prefHeight="220"/>
+            </VBox>
+            <Region VBox.vgrow="ALWAYS"/>
+            <HBox styleClass="status-bar" alignment="CENTER_LEFT">
+                <padding><Insets top="10" right="12" bottom="10" left="12"/></padding>
+                <Label fx:id="connectionStatus" styleClass="connection-status"/>
+            </HBox>
+        </VBox>
+    </left>
+
+    <!-- Center: main chat workspace -->
+    <center>
+        <BorderPane styleClass="center-pane">
+            <center>
+                <VBox styleClass="chat-area" spacing="6">
+                    <ListView fx:id="chatListView" styleClass="message-list" VBox.vgrow="ALWAYS"/>
+                    <Label fx:id="typingIndicator" text="" styleClass="typing-indicator" visible="false"/>
+                    <HBox styleClass="input-area" alignment="CENTER_LEFT" spacing="10">
+                        <padding><Insets top="12" right="18" bottom="12" left="18"/></padding>
+                        <TextArea fx:id="messageInput" promptText="Message #general..." styleClass="message-input" prefRowCount="2" wrapText="true" HBox.hgrow="ALWAYS"/>
+                        <Button fx:id="emojiButton" text="😊" styleClass="icon-button" onAction="#handleEmoji"/>
+                        <Button fx:id="attachButton" text="📎" styleClass="icon-button" onAction="#handleAttach"/>
+                        <Button fx:id="sendButton" text="Send" styleClass="send-button" onAction="#handleSend"/>
+                    </HBox>
+                </VBox>
+            </center>
+            <!-- overlay for popups -->
+            <bottom>
+                <StackPane fx:id="overlayPane" pickOnBounds="false" mouseTransparent="true"/>
+            </bottom>
+        </BorderPane>
+    </center>
+
+    <!-- Right: context / members -->
+    <right>
+        <VBox styleClass="right-pane" prefWidth="300">
+            <HBox styleClass="sidebar-header" alignment="CENTER_LEFT">
+                <padding><Insets top="14" right="12" bottom="14" left="12"/></padding>
+                <Label text="Members" styleClass="section-title"/>
+            </HBox>
+            <Separator/>
+            <ListView fx:id="memberListView" styleClass="member-list" VBox.vgrow="ALWAYS"/>
+            <Separator/>
+            <VBox styleClass="pinned" padding="8">
+                <Label text="Pinned" styleClass="section-title"/>
+                <ListView fx:id="pinnedListView" prefHeight="160"/>
+            </VBox>
+        </VBox>
+    </right>
+
+    <!-- Bottom status bar -->
+    <bottom>
+        <HBox styleClass="app-status" alignment="CENTER_LEFT">
+            <padding><Insets top="8" right="12" bottom="8" left="12"/></padding>
+            <Label text="Ready" styleClass="status-label"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

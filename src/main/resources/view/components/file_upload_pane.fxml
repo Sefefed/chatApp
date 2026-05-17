@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.nexuschat.client.controllers.FileUploadController"
+      spacing="8" styleClass="file-upload-pane" maxWidth="420" padding="12">
+    <Label text="Attach File" styleClass="section-title"/>
+    <HBox spacing="8">
+        <Button text="Choose File" onAction="#chooseFile" styleClass="secondary-button"/>
+        <Button text="Cancel" onAction="#close" styleClass="secondary-button"/>
+    </HBox>
+    <ProgressBar fx:id="progressBar" prefWidth="360" progress="0"/>
+    <Label fx:id="statusLabel" text="No file selected"/>
+</VBox>

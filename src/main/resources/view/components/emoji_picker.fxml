@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.nexuschat.client.controllers.EmojiPickerController"
+      spacing="8" styleClass="emoji-picker" maxWidth="360" maxHeight="240" padding="12">
+    <HBox spacing="8" alignment="CENTER_RIGHT">
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="×" onAction="#close" styleClass="icon-button"/>
+    </HBox>
+    <GridPane fx:id="grid" hgap="6" vgap="6">
+        <!-- emojis populated dynamically -->
+    </GridPane>
+</VBox>

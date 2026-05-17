@@ -1,0 +1,729 @@
+2026-05-17 18:01:41.038 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:02:21.077 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Connected to localhost:9090
+2026-05-17 18:02:42.931 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 18:02:46.822 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 18:02:48.511 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 18:03:19.461 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:03:19.572 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Disconnected from server
+2026-05-17 18:04:55.486 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:06:16.505 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:09:51.718 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:09:51.731 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:09:51.734 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:09:51.737 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:09:51.778 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:09:59.179 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:10:19.633 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:10:19.654 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:10:19.659 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:10:19.669 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:10:19.670 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 18:10:19.670 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:10:27.667 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:11:46.013 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:11:46.025 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:11:46.032 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:11:46.039 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:11:46.047 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:11:49.532 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:11:49.554 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:11:49.562 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:11:49.574 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:11:49.585 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:12:15.150 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:14:15.512 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:14:15.528 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:14:15.534 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:14:15.542 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:14:15.586 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:14:28.126 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:14:28.140 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:14:28.143 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:14:28.149 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:14:28.150 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 18:14:28.150 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:15:19.879 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:15:19.892 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:15:19.895 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:15:19.899 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:15:19.904 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:16:40.455 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:16:40.466 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:16:40.470 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:16:40.475 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:16:40.481 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:16:43.556 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:16:43.567 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:16:43.571 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:16:43.575 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:16:43.580 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:18:16.241 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:18:16.260 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:18:16.268 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:18:16.278 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9091
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:18:16.291 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:18:34.831 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:18:34.847 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:18:34.854 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:18:34.864 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 18:18:34.871 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 18:19:49.735 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:24:23.258 [main] WARN  com.nexuschat.server.RoomService - RoomService: database unavailable â€” rooms will not be persisted
+2026-05-17 18:24:23.272 [main] WARN  c.n.s.database.SchemaInitializer - SchemaInitializer: database not reachable â€” skipping schema setup
+2026-05-17 18:24:23.274 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:24:23.321 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:24:23.322 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 18:24:23.323 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:24:45.780 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:25:55.372 [main] INFO  com.nexuschat.server.ServerApp - New connection from /127.0.0.1:57625
+2026-05-17 18:25:55.378 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Connected to localhost:9090
+2026-05-17 18:25:55.394 [main] WARN  com.nexuschat.server.AuthManager - AuthManager: database unavailable â€” using in-memory store (data will not persist)
+2026-05-17 18:25:55.411 [main] WARN  com.nexuschat.server.MessageRouter - MessageRouter: database unavailable â€” messages will not be persisted
+2026-05-17 18:26:05.449 [pool-1-thread-1] INFO  com.nexuschat.server.AuthManager - User logged in: sefefe
+2026-05-17 18:26:05.450 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Registered client: sefefe
+2026-05-17 18:26:05.460 [pool-1-thread-1] INFO  com.nexuschat.server.ClientHandler - User logged in: sefefe
+2026-05-17 18:26:05.506 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 18:51:56.030 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Disconnected from server
+2026-05-17 18:51:56.030 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Unregistered client: sefefe
+2026-05-17 18:56:47.585 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 18:56:47.745 [main] INFO  com.nexuschat.server.RoomService - RoomService: loaded 1 room(s) from database
+2026-05-17 18:56:47.765 [main] INFO  c.n.s.database.SchemaInitializer - Running schema initialization…
+2026-05-17 18:56:47.811 [main] INFO  c.n.s.database.SchemaInitializer - Schema initialization complete — all tables ready.
+2026-05-17 18:56:47.859 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 18:56:47.864 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:56:47.865 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 18:56:47.868 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 18:57:17.468 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 18:57:41.845 [main] INFO  com.nexuschat.server.ServerApp - New connection from /127.0.0.1:50460
+2026-05-17 18:57:41.850 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Connected to localhost:9090
+2026-05-17 18:57:41.896 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 18:57:41.899 [main] INFO  com.nexuschat.server.AuthManager - AuthManager: using MySQL persistence
+2026-05-17 18:57:41.909 [main] INFO  com.nexuschat.server.MessageRouter - MessageRouter: message persistence enabled
+2026-05-17 18:57:57.957 [pool-1-thread-1] INFO  c.n.server.database.UserRepository - Created user: sefefe
+2026-05-17 18:58:03.456 [pool-1-thread-1] INFO  com.nexuschat.server.AuthManager - User logged in: sefefe
+2026-05-17 18:58:03.457 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Registered client: sefefe
+2026-05-17 18:58:03.478 [pool-1-thread-1] INFO  com.nexuschat.server.ClientHandler - User logged in: sefefe
+2026-05-17 18:58:03.537 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 19:05:07.564 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 19:05:07.670 [main] INFO  com.nexuschat.server.RoomService - RoomService: loaded 1 room(s) from database
+2026-05-17 19:05:07.681 [main] INFO  c.n.s.database.SchemaInitializer - Running schema initialization…
+2026-05-17 19:05:07.735 [main] INFO  c.n.s.database.SchemaInitializer - Schema initialization complete — all tables ready.
+2026-05-17 19:05:07.771 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 19:05:07.775 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 19:05:07.805 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 19:05:47.854 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Disconnected from server
+2026-05-17 19:05:47.853 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Unregistered client: sefefe
+2026-05-17 19:05:54.479 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 19:05:54.562 [main] INFO  com.nexuschat.server.RoomService - RoomService: loaded 1 room(s) from database
+2026-05-17 19:05:54.576 [main] INFO  c.n.s.database.SchemaInitializer - Running schema initialization…
+2026-05-17 19:05:54.594 [main] INFO  c.n.s.database.SchemaInitializer - Schema initialization complete — all tables ready.
+2026-05-17 19:05:54.627 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 19:05:54.632 [main] ERROR com.nexuschat.server.ServerApp - Could not start server on port 9090
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:555)
+	at java.base/sun.nio.ch.Net.bind(Net.java:544)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:167)
+	at com.nexuschat.server.ServerApp.start(ServerApp.java:48)
+	at com.nexuschat.server.ServerApp.main(ServerApp.java:83)
+2026-05-17 19:05:54.653 [main] INFO  com.nexuschat.server.ServerApp - Server shut down.
+2026-05-17 19:07:54.555 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 19:07:54.616 [main] INFO  com.nexuschat.server.RoomService - RoomService: loaded 1 room(s) from database
+2026-05-17 19:07:54.625 [main] INFO  c.n.s.database.SchemaInitializer - Running schema initialization…
+2026-05-17 19:07:54.672 [main] INFO  c.n.s.database.SchemaInitializer - Schema initialization complete — all tables ready.
+2026-05-17 19:07:54.694 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 19:07:54.697 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 19:07:54.698 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 19:07:54.699 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 19:11:05.984 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 19:11:30.065 [main] INFO  com.nexuschat.server.ServerApp - New connection from /127.0.0.1:51800
+2026-05-17 19:11:30.069 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Connected to localhost:9090
+2026-05-17 19:11:30.120 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 19:11:30.122 [main] INFO  com.nexuschat.server.AuthManager - AuthManager: using MySQL persistence
+2026-05-17 19:11:30.131 [main] INFO  com.nexuschat.server.MessageRouter - MessageRouter: message persistence enabled
+2026-05-17 19:11:31.420 [pool-1-thread-1] INFO  c.n.server.database.UserRepository - Created user: sir
+2026-05-17 19:11:40.620 [pool-1-thread-1] INFO  com.nexuschat.server.AuthManager - User logged in: sir
+2026-05-17 19:11:40.622 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Registered client: sir
+2026-05-17 19:11:40.646 [pool-1-thread-1] INFO  com.nexuschat.server.ClientHandler - User logged in: sir
+2026-05-17 19:11:40.748 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:64
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 19:12:14.456 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Disconnected from server
+2026-05-17 19:12:14.456 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Unregistered client: sir
+2026-05-17 19:44:03.782 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 19:44:03.827 [main] INFO  com.nexuschat.server.RoomService - RoomService: loaded 1 room(s) from database
+2026-05-17 19:44:03.839 [main] INFO  c.n.s.database.SchemaInitializer - Running schema initialization…
+2026-05-17 19:44:03.850 [main] INFO  c.n.s.database.SchemaInitializer - Schema initialization complete — all tables ready.
+2026-05-17 19:44:03.877 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 19:44:03.883 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 19:44:03.884 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 19:44:03.885 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 19:45:28.080 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 19:45:54.954 [main] INFO  com.nexuschat.server.ServerApp - New connection from /127.0.0.1:61006
+2026-05-17 19:45:54.958 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Connected to localhost:9090
+2026-05-17 19:45:54.991 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 19:45:54.992 [main] INFO  com.nexuschat.server.AuthManager - AuthManager: using MySQL persistence
+2026-05-17 19:45:55.002 [main] INFO  com.nexuschat.server.MessageRouter - MessageRouter: message persistence enabled
+2026-05-17 19:45:56.361 [pool-1-thread-1] INFO  com.nexuschat.server.AuthManager - User logged in: sefefe
+2026-05-17 19:45:56.384 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Registered client: sefefe
+2026-05-17 19:45:56.413 [pool-1-thread-1] INFO  com.nexuschat.server.ClientHandler - User logged in: sefefe
+2026-05-17 19:45:56.494 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:68
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 19:46:20.991 [pool-1-thread-1] INFO  com.nexuschat.server.AuthManager - User logged in: sefefe
+2026-05-17 19:46:20.993 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Registered client: sefefe
+2026-05-17 19:46:20.999 [pool-1-thread-1] INFO  com.nexuschat.server.ClientHandler - User logged in: sefefe
+2026-05-17 19:46:21.030 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:68
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 19:46:22.071 [pool-1-thread-1] INFO  com.nexuschat.server.AuthManager - User logged in: sefefe
+2026-05-17 19:46:22.073 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Registered client: sefefe
+2026-05-17 19:46:22.083 [pool-1-thread-1] INFO  com.nexuschat.server.ClientHandler - User logged in: sefefe
+2026-05-17 19:46:22.142 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:68
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 19:46:23.151 [pool-1-thread-1] INFO  com.nexuschat.server.AuthManager - User logged in: sefefe
+2026-05-17 19:46:23.153 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Registered client: sefefe
+2026-05-17 19:46:23.165 [pool-1-thread-1] INFO  com.nexuschat.server.ClientHandler - User logged in: sefefe
+2026-05-17 19:46:23.229 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:68
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 19:46:42.412 [pool-1-thread-1] INFO  com.nexuschat.server.ClientRegistry - Unregistered client: sefefe
+2026-05-17 19:46:42.412 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Disconnected from server
+2026-05-17 19:47:19.297 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 19:47:30.684 [main] INFO  com.nexuschat.server.ServerApp - New connection from /127.0.0.1:65264
+2026-05-17 19:47:30.685 [main] INFO  com.nexuschat.server.AuthManager - AuthManager: using MySQL persistence
+2026-05-17 19:47:30.686 [main] INFO  com.nexuschat.server.MessageRouter - MessageRouter: message persistence enabled
+2026-05-17 19:47:30.687 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Connected to localhost:9090
+2026-05-17 19:47:31.597 [pool-1-thread-2] INFO  com.nexuschat.server.AuthManager - User logged in: sir
+2026-05-17 19:47:31.601 [pool-1-thread-2] INFO  com.nexuschat.server.ClientRegistry - Registered client: sir
+2026-05-17 19:47:31.627 [pool-1-thread-2] INFO  com.nexuschat.server.ClientHandler - User logged in: sir
+2026-05-17 19:47:31.705 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: Error resolving onAction='#handleSearch', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:68
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2710)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:621)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:781)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:157)
+	at com.nexuschat.client.controllers.LoginController.onLoginSuccess(LoginController.java:130)
+	at com.nexuschat.client.services.PacketDispatcher.dispatch(PacketDispatcher.java:64)
+	at com.nexuschat.client.NetworkClient.lambda$startReaderThread$2(NetworkClient.java:123)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:457)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:456)
+	at javafx.graphics/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:96)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-17 19:47:39.406 [JavaFX Application Thread] INFO  com.nexuschat.client.NetworkClient - Disconnected from server
+2026-05-17 19:47:39.407 [pool-1-thread-2] INFO  com.nexuschat.server.ClientRegistry - Unregistered client: sir
+2026-05-17 19:48:24.872 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 20:05:39.807 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 20:05:39.863 [main] INFO  com.nexuschat.server.RoomService - RoomService: loaded 1 room(s) from database
+2026-05-17 20:05:39.870 [main] INFO  c.n.s.database.SchemaInitializer - Running schema initialization…
+2026-05-17 20:05:39.880 [main] INFO  c.n.s.database.SchemaInitializer - Schema initialization complete — all tables ready.
+2026-05-17 20:05:39.899 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 20:05:39.901 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 20:05:39.902 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 20:05:39.904 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 20:06:00.559 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 20:09:55.380 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 20:13:32.518 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 20:32:59.462 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 20:36:02.353 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 20:40:00.010 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 20:40:27.514 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 21:06:33.562 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - === LoginController initializing ===
+2026-05-17 21:06:33.564 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Registering packet handlers...
+2026-05-17 21:06:33.568 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Packet handlers registered successfully
+2026-05-17 21:06:34.094 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 21:06:44.149 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: 
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:42
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2692)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:286)
+	at com.nexuschat.client.controllers.LoginController.handleGuest(LoginController.java:351)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at jdk.internal.reflect.GeneratedMethodAccessor2.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:423)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:551)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:937)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.lang.IllegalArgumentException: Unable to coerce 8 to class javafx.geometry.Insets.
+	at javafx.fxml/com.sun.javafx.fxml.BeanAdapter.coerce(BeanAdapter.java:497)
+	at javafx.fxml/com.sun.javafx.fxml.BeanAdapter.put(BeanAdapter.java:259)
+	at javafx.fxml/com.sun.javafx.fxml.BeanAdapter.put(BeanAdapter.java:54)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.applyProperty(FXMLLoader.java:523)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processValue(FXMLLoader.java:373)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processPropertyAttribute(FXMLLoader.java:335)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processInstancePropertyAttributes(FXMLLoader.java:245)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:778)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	... 61 common frames omitted
+2026-05-17 21:06:44.807 [JavaFX Application Thread] ERROR c.n.c.controllers.LoginController - Failed to load dashboard
+javafx.fxml.LoadException: 
+/C:/Users/hp/OneDrive/Documents/chatApp/out/view/dashboard.fxml:42
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2692)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at com.nexuschat.client.controllers.LoginController.openMainDashboard(LoginController.java:286)
+	at com.nexuschat.client.controllers.LoginController.handleGuest(LoginController.java:351)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at jdk.internal.reflect.GeneratedMethodAccessor2.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:423)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:551)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:937)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.lang.IllegalArgumentException: Unable to coerce 8 to class javafx.geometry.Insets.
+	at javafx.fxml/com.sun.javafx.fxml.BeanAdapter.coerce(BeanAdapter.java:497)
+	at javafx.fxml/com.sun.javafx.fxml.BeanAdapter.put(BeanAdapter.java:259)
+	at javafx.fxml/com.sun.javafx.fxml.BeanAdapter.put(BeanAdapter.java:54)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.applyProperty(FXMLLoader.java:523)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processValue(FXMLLoader.java:373)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processPropertyAttribute(FXMLLoader.java:335)
+	at javafx.fxml/javafx.fxml.FXMLLoader$Element.processInstancePropertyAttributes(FXMLLoader.java:245)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:778)
+	at javafx.fxml/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2961)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2646)
+	... 61 common frames omitted
+2026-05-17 21:07:24.751 [main] INFO  c.n.server.database.DatabaseManager - Database connection established (jdbc:mysql://localhost:3306/nexuschat?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true)
+2026-05-17 21:07:24.776 [main] INFO  com.nexuschat.server.RoomService - RoomService: loaded 1 room(s) from database
+2026-05-17 21:07:24.780 [main] INFO  c.n.s.database.SchemaInitializer - Running schema initialization…
+2026-05-17 21:07:24.785 [main] INFO  c.n.s.database.SchemaInitializer - Schema initialization complete — all tables ready.
+2026-05-17 21:07:24.796 [main] INFO  c.nexuschat.server.HeartbeatService - Heartbeat service started (interval=15000ms, timeout=45000ms)
+2026-05-17 21:07:24.797 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 21:07:24.798 [main] INFO  com.nexuschat.server.ServerApp -    NexusChat Server  -  port 9090
+2026-05-17 21:07:24.798 [main] INFO  com.nexuschat.server.ServerApp - ===========================================
+2026-05-17 21:07:52.981 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - === LoginController initializing ===
+2026-05-17 21:07:52.984 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Registering packet handlers...
+2026-05-17 21:07:52.985 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Packet handlers registered successfully
+2026-05-17 21:07:53.532 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 21:08:55.380 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - === LoginController initializing ===
+2026-05-17 21:08:55.381 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Registering packet handlers...
+2026-05-17 21:08:55.383 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Packet handlers registered successfully
+2026-05-17 21:08:56.022 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 21:09:54.268 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - === LoginController initializing ===
+2026-05-17 21:09:54.270 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Registering packet handlers...
+2026-05-17 21:09:54.273 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Packet handlers registered successfully
+2026-05-17 21:09:54.769 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started
+2026-05-17 21:10:45.684 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - === LoginController initializing ===
+2026-05-17 21:10:45.687 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Registering packet handlers...
+2026-05-17 21:10:45.691 [JavaFX Application Thread] INFO  c.n.c.controllers.LoginController - Packet handlers registered successfully
+2026-05-17 21:10:46.356 [JavaFX Application Thread] INFO  com.nexuschat.client.ClientApp - NexusChat client started

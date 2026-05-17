@@ -1,0 +1,19 @@
+17:56:51.025 [main] WARN com.nexuschat.server.RoomService -- RoomService: database unavailable — rooms will not be persisted
+17:56:51.043 [main] WARN com.nexuschat.server.database.SchemaInitializer -- SchemaInitializer: database not reachable — skipping schema setup
+17:56:51.047 [main] INFO com.nexuschat.server.HeartbeatService -- Heartbeat service started (interval=15000ms, timeout=45000ms)
+17:56:51.052 [main] INFO com.nexuschat.server.ServerApp -- ===========================================
+17:56:51.052 [main] INFO com.nexuschat.server.ServerApp --    NexusChat Server  -  port 9091
+17:56:51.052 [main] INFO com.nexuschat.server.ServerApp -- ===========================================
+18:02:21.075 [main] INFO com.nexuschat.server.ServerApp -- New connection from /127.0.0.1:50817
+18:02:21.092 [main] WARN com.nexuschat.server.AuthManager -- AuthManager: database unavailable — using in-memory store (data will not persist)
+18:02:21.103 [main] WARN com.nexuschat.server.MessageRouter -- MessageRouter: database unavailable — messages will not be persisted
+18:02:42.736 [pool-1-thread-1] INFO com.nexuschat.server.AuthManager -- User logged in: sefefe
+18:02:42.737 [pool-1-thread-1] INFO com.nexuschat.server.ClientRegistry -- Registered client: sefefe
+18:02:42.765 [pool-1-thread-1] INFO com.nexuschat.server.ClientHandler -- User logged in: sefefe
+18:02:46.789 [pool-1-thread-1] INFO com.nexuschat.server.AuthManager -- User logged in: sefefe
+18:02:46.790 [pool-1-thread-1] INFO com.nexuschat.server.ClientRegistry -- Registered client: sefefe
+18:02:46.792 [pool-1-thread-1] INFO com.nexuschat.server.ClientHandler -- User logged in: sefefe
+18:02:48.450 [pool-1-thread-1] INFO com.nexuschat.server.AuthManager -- User logged in: sefefe
+18:02:48.450 [pool-1-thread-1] INFO com.nexuschat.server.ClientRegistry -- Registered client: sefefe
+18:02:48.453 [pool-1-thread-1] INFO com.nexuschat.server.ClientHandler -- User logged in: sefefe
+18:03:19.572 [pool-1-thread-1] INFO com.nexuschat.server.ClientRegistry -- Unregistered client: sefefe
